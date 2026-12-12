@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.6](https://github.com/Project-Colony/orCAL/compare/v0.4.5...v0.4.6) (2026-12-12)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 85 updates ([#70](https://github.com/Project-Colony/orCAL/issues/70)) ([394fe21](https://github.com/Project-Colony/orCAL/commit/394fe21f25f42b4ee6b6130c0a835998959f06b4))
+
 ## [0.4.5](https://github.com/Project-Colony/orCAL/compare/v0.4.4...v0.4.5) (2026-12-04)
 
 
