@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.6](https://github.com/Project-Colony/orCAL/compare/v0.4.5...v0.4.6) (2026-12-18)
+
+
+### Fixes
+
+* **deps:** bump jiff-core from 1.1.0 to 1.1.1 ([#75](https://github.com/Project-Colony/orCAL/issues/75)) ([ba72b80](https://github.com/Project-Colony/orCAL/commit/ba72b80007f54f75a8c518988976be5b5982224b))
+* **deps:** bump the cargo-minor group across 1 directory with 25 updates ([#76](https://github.com/Project-Colony/orCAL/issues/76)) ([58aa6e8](https://github.com/Project-Colony/orCAL/commit/58aa6e82348711b2d58f24144c9c12c136013dcb))
+* **deps:** bump the cargo-minor group with 85 updates ([#70](https://github.com/Project-Colony/orCAL/issues/70)) ([394fe21](https://github.com/Project-Colony/orCAL/commit/394fe21f25f42b4ee6b6130c0a835998959f06b4))
+
 ## [0.4.5](https://github.com/Project-Colony/orCAL/compare/v0.4.4...v0.4.5) (2026-12-04)
 
 
