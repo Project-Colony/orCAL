@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.7](https://github.com/Project-Colony/orCAL/compare/v0.4.6...v0.4.7) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 22 updates ([#79](https://github.com/Project-Colony/orCAL/issues/79)) ([9a3cfab](https://github.com/Project-Colony/orCAL/commit/9a3cfab46b433c6a881d8bd72f987840d28af2e6))
+* **deps:** bump windows-sys from 0.61.2 to 0.101.0 ([#71](https://github.com/Project-Colony/orCAL/issues/71)) ([2cf45bc](https://github.com/Project-Colony/orCAL/commit/2cf45bc5258b0da24b5235c7dbc1432e97342e6d))
+
 ## [0.4.6](https://github.com/Project-Colony/orCAL/compare/v0.4.5...v0.4.6) (2026-12-18)
 
 
