@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.8](https://github.com/Project-Colony/orCAL/compare/v0.4.7...v0.4.8) (2026-12-31)
+
+
+### Fixes
+
+* show the whole result when it is long ([#80](https://github.com/Project-Colony/orCAL/issues/80)) ([e6af328](https://github.com/Project-Colony/orCAL/commit/e6af328ccf1ea8aae60c1d6da1ceee35ff981b1f))
+
 ## [0.4.7](https://github.com/Project-Colony/orCAL/compare/v0.4.6...v0.4.7) (2026-12-25)
 
 
