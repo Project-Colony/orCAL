@@ -71,7 +71,7 @@
 }
 
 .calculator-tablet-frame .screen-result {
-  font-size: calc(54px * var(--font-scale));
+  --result-size: calc(54px * var(--font-scale));
 }
 
 .calculator-tablet-frame .calculator-keypad {

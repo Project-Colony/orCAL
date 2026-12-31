@@ -374,14 +374,13 @@ select {
 }
 
 .screen-result {
-  font-size: calc(40px * var(--font-scale));
+  --result-size: calc(40px * var(--font-scale));
+  font-size: var(--result-size);
   font-weight: 700;
-  /* Prevent baseline/line-height changes from shifting the display when digits change. */
-  line-height: 1.2;
-  height: 1.2em;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
+  /* The height stays when screen.js makes the digits of a long result smaller. */
+  line-height: calc(1.2 * var(--result-size));
+  height: calc(1.2 * var(--result-size));
+  /* Not a flex box: text pushed out of its left side cannot be measured. */
   width: 100%;
   white-space: nowrap;
   overflow: hidden;

@@ -1,12 +1,10 @@
 import { boot } from "./common/chrome.js";
 import { decimalSeparator, engineError, localizeNumber, t } from "./common/i18n.js";
 import { isPreferencesOpen } from "./common/preferences.js";
+import { showResult } from "./common/screen.js";
 
 const keypad = document.querySelector(".calculator-keypad");
 const expressionEl = document.querySelector("[data-expression]");
-const resultEl = document.querySelector("[data-result]");
-const resultWrapperEl = document.querySelector(".screen-result-wrapper");
-const resultTooltipEl = document.querySelector("[data-result-tooltip]");
 
 const tauriInvoke = window.__TAURI__?.core?.invoke ?? null;
 
@@ -82,20 +80,7 @@ const renderKeys = () => {
 const updateScreen = () => {
   const result = state.error ? t(state.error) : localizeNumber(state.result || "0");
   expressionEl.textContent = localizeNumber(state.expression);
-  resultEl.textContent = result;
-  if (resultTooltipEl) {
-    resultTooltipEl.textContent = result;
-  }
-  if (resultWrapperEl) {
-    requestAnimationFrame(() => {
-      const isOverflowing =
-        resultEl.scrollWidth > resultEl.clientWidth;
-      resultWrapperEl.classList.toggle(
-        "screen-result-wrapper--tooltip",
-        isOverflowing,
-      );
-    });
-  }
+  showResult(result);
 };
 
 // The number the expression ends with. A "-" in front of it is its sign only at
