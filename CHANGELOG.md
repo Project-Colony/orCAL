@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.9](https://github.com/Project-Colony/orCAL/compare/v0.4.8...v0.4.9) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#83](https://github.com/Project-Colony/orCAL/issues/83)) ([28ae535](https://github.com/Project-Colony/orCAL/commit/28ae535c75583645f3b9a4b9f5a7e0ff9d3cbfe7))
+* **deps:** bump the cargo-minor group with 9 updates ([#82](https://github.com/Project-Colony/orCAL/issues/82)) ([ee2b98f](https://github.com/Project-Colony/orCAL/commit/ee2b98f724c21c410711399b3dc1ede4bac1ec11))
+
 ## [0.4.8](https://github.com/Project-Colony/orCAL/compare/v0.4.7...v0.4.8) (2026-12-31)
 
 
